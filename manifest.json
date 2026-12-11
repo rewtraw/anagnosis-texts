@@ -847,7 +847,7 @@
    "year": 1200,
    "original": true,
    "licence": "Public domain text; markup CC0 1.0",
-   "source": "Wikipedia, \"Emerald Tablet\" (Steele & Singer 1928)",
+   "source": "Wikipedia, \"Emerald Tablet\" (the Latin vulgate)",
    "sections": 18,
    "works": [
     {
@@ -876,6 +876,48 @@
      "title": "Emerald Tablet",
      "file": "texts/hermetica-emerald-steele/emerald-tablet.usfm",
      "urn": "urn:cts:anagnosis:hermetica.emeraldtablet.steele-eng",
+     "cite": "vp"
+    }
+   ]
+  },
+  {
+   "edition": "newton.en",
+   "name": "Newton (c. 1680)",
+   "group": "Emerald Tablet (Newton)",
+   "language": "en",
+   "translator": "Isaac Newton",
+   "year": 1680,
+   "original": false,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "Wikipedia, \"Emerald Tablet\": Isaac Newton's translation, Keynes MS. 28 (The Chymistry of Isaac Newton, ed. W. R. Newman), its spelling modernised as Wikipedia gives it; its twenty lines set on the vulgate's eighteen by sense",
+   "sections": 18,
+   "works": [
+    {
+     "work": "emerald-tablet",
+     "title": "Emerald Tablet",
+     "file": "texts/hermetica-emerald-newton/emerald-tablet.usfm",
+     "urn": "urn:cts:anagnosis:hermetica.emeraldtablet.newton-eng",
+     "cite": "vp"
+    }
+   ]
+  },
+  {
+   "edition": "holmyard.en",
+   "name": "Holmyard, from the Arabic (1923)",
+   "group": "Emerald Tablet (Holmyard, from the Arabic)",
+   "language": "en",
+   "translator": "E. J. Holmyard",
+   "year": 1923,
+   "original": false,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "Wikipedia, \"Emerald Tablet\": E. J. Holmyard's translation (Nature 112, 1923) of the shorter Arabic text in the Jabirian corpus; set on the vulgate's lines by sense, the vulgate's 7 and 12-18 having no counterpart",
+   "sections": 9,
+   "works": [
+    {
+     "work": "emerald-tablet",
+     "title": "Emerald Tablet",
+     "file": "texts/hermetica-emerald-holmyard/emerald-tablet.usfm",
+     "urn": "urn:cts:anagnosis:hermetica.emeraldtablet.holmyard-eng",
      "cite": "vp"
     }
    ]

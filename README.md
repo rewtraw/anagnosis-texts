@@ -26,6 +26,8 @@ traditions around it. They are published here so that anyone can read them, buil
 | Parmenides, On Nature | Burnet (1920) | English | 1 | 16 | [greek-parmenides](texts/greek-parmenides) | Public domain text; markup CC0 1.0 |
 | Emerald Tablet | Latin | Latin | 1 | 18 | [hermetica-emerald-latin](texts/hermetica-emerald-latin) | Public domain text; markup CC0 1.0 |
 | Emerald Tablet | Steele & Singer (1928) | English | 1 | 18 | [hermetica-emerald-steele](texts/hermetica-emerald-steele) | Public domain text; markup CC0 1.0 |
+| Emerald Tablet (Newton) | Newton (c. 1680) | English | 1 | 18 | [hermetica-emerald-newton](texts/hermetica-emerald-newton) | Public domain text; markup CC0 1.0 |
+| Emerald Tablet (Holmyard, from the Arabic) | Holmyard, from the Arabic (1923) | English | 1 | 9 | [hermetica-emerald-holmyard](texts/hermetica-emerald-holmyard) | Public domain text; markup CC0 1.0 |
 | The Kybalion | 1908 | English | 1 | 269 | [hermetica-kybalion](texts/hermetica-kybalion) | Public domain text; markup CC0 1.0 |
 | Yoga Sutras of Patanjali | Johnston (1912) | English | 1 | 195 | [indian-johnston](texts/indian-johnston) | Public domain text; markup CC0 1.0 |
 | Sefer Yetzirah and Bahir | Sefaria (CC0) | English | 2 | 133 | [kabbalah-sefaria](texts/kabbalah-sefaria) | CC0 1.0 (Sefaria's translations); markup CC0 1.0 |
