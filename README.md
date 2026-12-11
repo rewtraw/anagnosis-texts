@@ -24,7 +24,7 @@ traditions around it. They are published here so that anyone can read them, buil
 | Plotinus, Enneads | Greek (Volkmann) | Greek | 1 | 653 | [greek-plotinus-volkmann](texts/greek-plotinus-volkmann) | CC BY-SA 4.0 |
 | Heraclitus, Fragments | Burnet (1920) | English | 1 | 130 | [greek-heraclitus](texts/greek-heraclitus) | Public domain text; markup CC0 1.0 |
 | Parmenides, On Nature | Burnet (1920) | English | 1 | 16 | [greek-parmenides](texts/greek-parmenides) | Public domain text; markup CC0 1.0 |
-| Emerald Tablet | Latin | la | 1 | 18 | [hermetica-emerald-latin](texts/hermetica-emerald-latin) | Public domain text; markup CC0 1.0 |
+| Emerald Tablet | Latin | Latin | 1 | 18 | [hermetica-emerald-latin](texts/hermetica-emerald-latin) | Public domain text; markup CC0 1.0 |
 | Emerald Tablet | Steele & Singer (1928) | English | 1 | 18 | [hermetica-emerald-steele](texts/hermetica-emerald-steele) | Public domain text; markup CC0 1.0 |
 | The Kybalion | 1908 | English | 1 | 269 | [hermetica-kybalion](texts/hermetica-kybalion) | Public domain text; markup CC0 1.0 |
 | Yoga Sutras of Patanjali | Johnston (1912) | English | 1 | 195 | [indian-johnston](texts/indian-johnston) | Public domain text; markup CC0 1.0 |
@@ -67,6 +67,16 @@ traditions around it. They are published here so that anyone can read them, buil
 | The Meaning of the Glorious Koran (Pickthall, 1930) | Pickthall (1930) | English | 1 | 6,236 | [quran-pickthall](texts/quran-pickthall) | Public domain text; markup CC0 1.0 |
 | The Qur'an (Arabic, Tanzil Uthmani 1.1) | Arabic (Tanzil Uthmani) | ar | 1 | 6,236 | [quran-arabic](texts/quran-arabic) | Tanzil Quran Text, CC BY 3.0, verbatim; source: Tanzil Project, https://tanzil.net |
 | The Yü-li or Precious Records (Clarke) | Clarke (1898) | English | 1 | 236 | [chinese-clarke](texts/chinese-clarke) | Public domain text; markup CC0 1.0 |
+| The Mihr Yasht (Darmesteter) | Darmesteter (1883) | English | 1 | 146 | [persian-darmesteter](texts/persian-darmesteter) | Public domain text; markup CC0 1.0 |
+| Julian, Hymn to King Helios (Wright) | Wright (1913) | English | 1 | 29 | [greek-wright](texts/greek-wright) | Public domain text; markup CC0 1.0 |
+| Julian, Hymn to King Helios (Greek) | Greek (Wright) | Greek | 1 | 29 | [greek-wright-greek](texts/greek-wright-greek) | CC BY-SA 4.0 |
+| Augustine, Confessions (Pusey, 1838) | Pusey (1838) | English | 1 | 453 | [latin-augustine-pusey](texts/latin-augustine-pusey) | Public domain text; markup CC0 1.0 |
+| Augustine, Confessions (Latin, Migne 1841) | Latin (Migne) | Latin | 1 | 453 | [latin-augustine-migne](texts/latin-augustine-migne) | Public domain text; markup CC0 1.0 |
+| Hippolytus, The Refutation of All Heresies (MacMahon, 1886) | MacMahon (1868) | English | 1 | 444 | [fathers-macmahon](texts/fathers-macmahon) | Public domain text; markup CC0 1.0 |
+| Athenagoras, A Plea for the Christians (Pratten, 1885) | Pratten (1885) | English | 1 | 37 | [fathers-pratten](texts/fathers-pratten) | Public domain text; markup CC0 1.0 |
+| Clement of Alexandria, Exhortation to the Heathen (Wilson, 1885) | Wilson (1867) | English | 1 | 176 | [fathers-wilson](texts/fathers-wilson) | Public domain text; markup CC0 1.0 |
+| Hatha Yoga Pradipika (Sinh, 1914) | Sinh (1914) | English | 1 | 378 | [indian-sinh-hyp](texts/indian-sinh-hyp) | Public domain text; markup CC0 1.0 |
+| The Serpent Power: Shat-chakra-nirupana and Paduka-panchaka (Avalon, 1924) | Avalon (1924) | English | 2 | 63 | [indian-avalon-sp](texts/indian-avalon-sp) | Public domain in the US; markup CC0 1.0 |
 | Swedenborg, Heaven and Hell (Ager, revised 1919) | Ager, revised (1919) | English | 1 | 605 | [mystic-ager](texts/mystic-ager) | Public domain text; markup CC0 1.0 |
 
 ## Books

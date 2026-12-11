@@ -1861,6 +1861,223 @@
    ]
   },
   {
+   "edition": "darmesteter.en",
+   "name": "Darmesteter (1883)",
+   "group": "The Mihr Yasht (Darmesteter)",
+   "language": "en",
+   "translator": "James Darmesteter",
+   "year": 1883,
+   "original": false,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "The Zend-Avesta, Part II: The Sîrôzahs, Yasts and Nyâyis, translated by James Darmesteter (Sacred Books of the East 23, Oxford, 1883), pp. 119-158, X. Mihir Yast; read with OCR from the page images of archive.org wg923 and corrected against them, with Joseph H. Peterson's transcription (avesta.org) as a second witness. Darmesteter's introduction and footnotes are left out; the print's italic letters for Avestan sounds are plain letters, its circumflexes kept.",
+   "sections": 146,
+   "works": [
+    {
+     "work": "mihr-yasht",
+     "title": "The Mihr Yasht (Hymn to Mithra)",
+     "file": "texts/persian-darmesteter/mihr-yasht.usfm",
+     "urn": "urn:cts:anagnosis:avesta.mihryasht.darmesteter-eng",
+     "cite": "cp.vp"
+    }
+   ]
+  },
+  {
+   "edition": "wright.en",
+   "name": "Wright (1913)",
+   "group": "Julian, Hymn to King Helios (Wright)",
+   "language": "en",
+   "translator": "Wilmer Cave Wright",
+   "year": 1913,
+   "original": false,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "The Works of the Emperor Julian, with an English translation by Wilmer Cave Wright, vol. I (Loeb Classical Library 13, London and New York, 1913), pp. 353-435, Oration IV, Hymn to King Helios; the Wikisource transcription (en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Hymn_to_King_Helios), collated against the archive.org scan worksofemperorj01juli and corrected to it. Wright's introduction and notes left out; divided at the Spanheim pages, as Wikisource places them in the English.",
+   "sections": 29,
+   "works": [
+    {
+     "work": "hymn-to-helios",
+     "title": "Hymn to King Helios",
+     "file": "texts/greek-wright/hymn-to-helios.usfm",
+     "urn": "urn:cts:anagnosis:julian.hymntohelios.wright-eng",
+     "cite": "vp"
+    }
+   ]
+  },
+  {
+   "edition": "wright.grc",
+   "name": "Greek (Wright)",
+   "group": "Julian, Hymn to King Helios (Greek)",
+   "language": "grc",
+   "translator": null,
+   "year": 1913,
+   "original": true,
+   "licence": "CC BY-SA 4.0",
+   "source": "Perseus Digital Library, github.com/PerseusDL/canonical-greekLit, tlg2003.tlg011.perseus-grc2 (Wright's Loeb text, 1913), CC BY-SA 4.0; divided at the Spanheim page milestones.",
+   "sections": 29,
+   "works": [
+    {
+     "work": "hymn-to-helios",
+     "title": "Hymn to King Helios",
+     "file": "texts/greek-wright-greek/hymn-to-helios.usfm",
+     "urn": "urn:cts:anagnosis:julian.hymntohelios.wright-grc",
+     "cite": "vp"
+    }
+   ]
+  },
+  {
+   "edition": "pusey.en",
+   "name": "Pusey (1838)",
+   "group": "Augustine, Confessions (Pusey, 1838)",
+   "language": "en",
+   "translator": "E. B. Pusey",
+   "year": 1838,
+   "original": false,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "The Confessions of S. Augustine, translated by E. B. Pusey (Library of Fathers of the Holy Catholic Church 1, Oxford, 1838), as transcribed by Project Gutenberg (ebook 3296). Paragraphs matched to the Latin's numbered sections; quoted verse joined to its section, three paragraphs divided where a section begins.",
+   "sections": 453,
+   "works": [
+    {
+     "work": "confessions",
+     "title": "The Confessions",
+     "file": "texts/latin-augustine-pusey/confessions.usfm",
+     "urn": "urn:cts:anagnosis:augustine.confessions.pusey-eng",
+     "cite": "cp.vp"
+    }
+   ]
+  },
+  {
+   "edition": "migne.la",
+   "name": "Latin (Migne)",
+   "group": "Augustine, Confessions (Latin, Migne 1841)",
+   "language": "la",
+   "translator": null,
+   "year": 1841,
+   "original": true,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "Patrologia Latina 32 (Paris, 1841), the Maurist text, as Latin Wikisource transcribes it (la.wikisource.org, Confessiones (ed. Migne)); Migne's scripture references and the book summaries left out, the chapter headings kept.",
+   "sections": 453,
+   "works": [
+    {
+     "work": "confessions",
+     "title": "The Confessions",
+     "file": "texts/latin-augustine-migne/confessions.usfm",
+     "urn": "urn:cts:anagnosis:augustine.confessions.migne-lat",
+     "cite": "cp.vp"
+    }
+   ]
+  },
+  {
+   "edition": "macmahon.en",
+   "name": "MacMahon (1868)",
+   "group": "Hippolytus, The Refutation of All Heresies (MacMahon, 1886)",
+   "language": "en",
+   "translator": "J. H. MacMahon",
+   "year": 1886,
+   "original": false,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "Hippolytus, The Refutation of All Heresies, translated by J. H. MacMahon, in The Ante-Nicene Fathers, vol. 5 (Buffalo, 1886), as transcribed by the Christian Classics Ethereal Library (ccel.org, ANF05). Footnotes left out; chapters divided at the edition's paragraphs, numbered in order.",
+   "sections": 444,
+   "works": [
+    {
+     "work": "refutation",
+     "title": "The Refutation of All Heresies",
+     "file": "texts/fathers-macmahon/refutation.usfm",
+     "urn": "urn:cts:anagnosis:hippolytus.refutation.macmahon-eng",
+     "cite": "cp.vp"
+    }
+   ]
+  },
+  {
+   "edition": "pratten.en",
+   "name": "Pratten (1885)",
+   "group": "Athenagoras, A Plea for the Christians (Pratten, 1885)",
+   "language": "en",
+   "translator": "B. P. Pratten",
+   "year": 1885,
+   "original": false,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "Athenagoras, A Plea for the Christians, translated by B. P. Pratten, in The Ante-Nicene Fathers, vol. 2 (Buffalo, 1885), as transcribed by the Christian Classics Ethereal Library (ccel.org, ANF02). Footnotes left out; one passage per chapter.",
+   "sections": 37,
+   "works": [
+    {
+     "work": "plea",
+     "title": "A Plea for the Christians",
+     "file": "texts/fathers-pratten/plea.usfm",
+     "urn": "urn:cts:anagnosis:athenagoras.plea.pratten-eng",
+     "cite": "vp"
+    }
+   ]
+  },
+  {
+   "edition": "wilson.en",
+   "name": "Wilson (1867)",
+   "group": "Clement of Alexandria, Exhortation to the Heathen (Wilson, 1885)",
+   "language": "en",
+   "translator": "William Wilson",
+   "year": 1885,
+   "original": false,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "Clement of Alexandria, Exhortation to the Heathen, translated by William Wilson, in The Ante-Nicene Fathers, vol. 2 (Buffalo, 1885), as transcribed by the Christian Classics Ethereal Library (ccel.org, ANF02). Footnotes left out; chapters divided at the edition's paragraphs, numbered in order.",
+   "sections": 176,
+   "works": [
+    {
+     "work": "exhortation",
+     "title": "Exhortation to the Heathen",
+     "file": "texts/fathers-wilson/exhortation.usfm",
+     "urn": "urn:cts:anagnosis:clement.exhortation.wilson-eng",
+     "cite": "cp.vp"
+    }
+   ]
+  },
+  {
+   "edition": "sinh.en",
+   "name": "Sinh (1914)",
+   "group": "Hatha Yoga Pradipika (Sinh, 1914)",
+   "language": "en",
+   "translator": "Pancham Sinh",
+   "year": 1914,
+   "original": false,
+   "licence": "Public domain text; markup CC0 1.0",
+   "source": "The Hatha Yoga Pradipika, translated by Pancham Sinh (Sacred Books of the Hindus, Panini Office, Allahabad, 1914), as transcribed by sacred-texts.com (hin/hyp). Sinh's notes and introduction left out.",
+   "sections": 378,
+   "works": [
+    {
+     "work": "hatha-yoga-pradipika",
+     "title": "Hatha Yoga Pradipika",
+     "file": "texts/indian-sinh-hyp/hatha-yoga-pradipika.usfm",
+     "urn": "urn:cts:anagnosis:hatha-yoga.hathayogapradipika.sinh-eng",
+     "cite": "cp.vp"
+    }
+   ]
+  },
+  {
+   "edition": "avalon.en",
+   "name": "Avalon (1924)",
+   "group": "The Serpent Power: Shat-chakra-nirupana and Paduka-panchaka (Avalon, 1924)",
+   "language": "en",
+   "translator": "Arthur Avalon",
+   "year": 1924,
+   "original": false,
+   "licence": "Public domain in the US; markup CC0 1.0",
+   "source": "Arthur Avalon, The Serpent Power, being the Shat-chakra-nirupana and Paduka-panchaka, 2nd revised edition (Ganesh & Co., Madras, 1924): the verses of both works, transcribed from the printing (archive.org in.ernet.dli.2015.283748). Commentary, notes and introduction left out.",
+   "sections": 63,
+   "works": [
+    {
+     "work": "paduka-panchaka",
+     "title": "Paduka-panchaka",
+     "file": "texts/indian-avalon-sp/paduka-panchaka.usfm",
+     "urn": "urn:cts:anagnosis:serpent-power.padukapanchaka.avalon-eng",
+     "cite": "vp"
+    },
+    {
+     "work": "shat-chakra-nirupana",
+     "title": "Shat-chakra-nirupana",
+     "file": "texts/indian-avalon-sp/shat-chakra-nirupana.usfm",
+     "urn": "urn:cts:anagnosis:serpent-power.shatchakranirupana.avalon-eng",
+     "cite": "vp"
+    }
+   ]
+  },
+  {
    "edition": "ager.en",
    "name": "Ager, revised (1919)",
    "group": "Swedenborg, Heaven and Hell (Ager, revised 1919)",
